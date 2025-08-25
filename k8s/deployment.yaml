@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: mcp
-          image: ghcr.io/sayjeyhi/mcp.com:latest
+          image: ghcr.io/sayjeyhi/presentation-mcp:latest
           ports:
             - containerPort: 8080
 
